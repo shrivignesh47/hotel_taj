@@ -32,8 +32,8 @@ const HotelTajMenu = () => {
 
   return (
     <div className="w-screen h-screen bg-black flex justify-center items-center">
-      <div className="absolute top-4 left-1/2 z-50 w-[calc(100%-2rem)] max-w-3xl -translate-x-1/2 rounded-xl border-2 border-[#d2a260] bg-[#121414]/95 px-4 py-3 text-center text-sm text-white shadow-xl sm:text-base">
-        An additional packaging charge of <strong className="text-lg text-[#d2a260]">₹10</strong> applies to all parcel and takeaway orders. Thank you for your understanding!
+      <div className="absolute top-11 left-1/2 z-50 w-[calc(100%-2rem)] max-w-4xl -translate-x-1/2 rounded-xl border-2 border-[#d2a260] bg-[#121414]/95 px-4 py-3 text-center text-sm text-white shadow-xl sm:text-base">
+        An additional packaging charge of <strong className="text-lg text-[#d2a260]">10%</strong> applies to all parcel and takeaway orders. Thank you for your understanding!
       </div>
       <Swiper
         modules={[Navigation, Pagination]}
