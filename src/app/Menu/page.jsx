@@ -68,6 +68,9 @@ export default function Manu() {
         </div>
       </div>
       <div className="max-w-7xl mx-auto px-4 py-6 font-serif relative">
+        <div className="mb-6 rounded-xl border-2 border-[#d2a260] bg-[#1a1c1c] px-5 py-4 text-center text-base text-white shadow-lg sm:text-lg">
+          An additional packaging charge of <strong className="text-xl text-[#d2a260]">₹10</strong> applies to all parcel and takeaway orders. Thank you for your understanding!
+        </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {menuCategories.map((category, index) => (
             <div 
